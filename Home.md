@@ -1,5 +1,5 @@
 Welcome to the IARiskCase wiki!
 
-Below is the answer to quesiton 2
 
 
+Question2 can be found here
