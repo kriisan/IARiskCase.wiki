@@ -6,3 +6,4 @@ This program was developed to accept a dynamic input based on the portfolio.csv 
 
 
 [Question2](https://github.com/kriisan/IARiskCase/wiki/Question2)
+
